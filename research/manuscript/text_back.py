@@ -44,8 +44,9 @@ DATA_AVAIL = ("The UCI Stock Portfolio Performance data set is publicly availabl
               "Kenneth R. French Data Library files are publicly available at https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html; "
               "the exact files used (CRSP vintage 2026-10) are identified by SHA-256 checksums in the replication package.")
 REPO_URL = "https://github.com/darkhorse0204/factor-weight-surfaces-regime-change"
+ZENODO_DOI = ""   # concept DOI of the archived release, e.g. "10.5281/zenodo.1234567"; filled in once Zenodo has archived it
 CODE_AVAIL = ("All code, raw predictions, result tables, figures and the script that generates this manuscript are available at "
-              f"{REPO_URL}.")
+              f"{REPO_URL}" + (f" and are archived at Zenodo (https://doi.org/{ZENODO_DOI})." if ZENODO_DOI else "."))
 CODE_AVAIL_BLIND = ("All code, raw predictions, result tables, figures and the script that generates this manuscript are available "
                     "in an anonymised replication repository: [anonymised link to be inserted at submission].")
 FUNDING = ("This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.")

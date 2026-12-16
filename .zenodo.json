@@ -1,10 +1,13 @@
 {
-  "title": "Do learned factor-weight surfaces survive regime change? Replication package",
+  "title": "Replication package for: Do learned factor-weight surfaces survive regime change? Evidence from mixture-designed stock selection",
   "upload_type": "software",
-  "description": "Code, data (with SHA-256 checksums), raw predictions, result tables and figures for the paper 'Do learned factor-weight surfaces survive regime change? A Bayesian and machine-learning re-evaluation of mixture-designed stock selection'.",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "description": "Code, input data (with SHA-256 checksums), raw out-of-fold and cross-regime predictions, result tables, figures and the scripts that rebuild the manuscript and its Internet Appendix for the paper 'Do learned factor-weight surfaces survive regime change? Evidence from mixture-designed stock selection' by Ansh Jerath and Pallavi Mishra (Vellore Institute of Technology).",
   "creators": [
-    {"name": "Jerath, Ansh", "affiliation": "Vellore Institute of Technology"},
-    {"name": "Mishra, Pallavi", "affiliation": "Vellore Institute of Technology"}
+    {"name": "Jerath, Ansh", "affiliation": "Department of Information Technology, Vellore Institute of Technology, Vellore, India"},
+    {"name": "Mishra, Pallavi", "affiliation": "Department of Mathematics, School of Advanced Sciences, Vellore Institute of Technology, Vellore, India"}
   ],
-  "keywords": ["mixture design", "stock selection", "BART", "regime change", "factor weights"]
+  "keywords": ["mixture design", "stock selection", "factor weights", "Bayesian additive regression trees", "regime change", "out-of-sample evaluation"]
 }

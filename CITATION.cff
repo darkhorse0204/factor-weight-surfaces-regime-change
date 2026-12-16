@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software or its results, please cite it as below."
-title: "Do learned factor-weight surfaces survive regime change? Replication package"
+title: "Replication package for: Do learned factor-weight surfaces survive regime change? Evidence from mixture-designed stock selection"
 version: 1.0.0
-date-released: 2026-12-10
+license: MIT
+date-released: 2026-12-16
 authors:
   - family-names: Jerath
     given-names: Ansh
