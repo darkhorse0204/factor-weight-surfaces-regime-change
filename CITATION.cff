@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Do learned factor-weight surfaces survive regime change? Replication package"
+version: 1.0.0
+date-released: 2026-12-10
+authors:
+  - family-names: Jerath
+    given-names: Ansh
+    affiliation: "Department of Information Technology, Vellore Institute of Technology, Vellore, India"
+  - family-names: Mishra
+    given-names: Pallavi
+    affiliation: "Department of Mathematics, School of Advanced Sciences, Vellore Institute of Technology, Vellore, India"
+repository-code: "https://github.com/darkhorse0204/factor-weight-surfaces-regime-change"
+keywords:
+  - mixture design
+  - stock selection
+  - Bayesian additive regression trees
+  - regime change
+  - factor weights

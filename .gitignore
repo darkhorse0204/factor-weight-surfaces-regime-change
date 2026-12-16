@@ -1,0 +1,21 @@
+# Allow-list for the public replication package: code, input data (with checksums), results and the
+# scripts that rebuild the paper. Manuscript outputs (deliverables/) are generated locally and not published.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/.zenodo.json
+!/research/
+
+# local environment, logs, helper scripts and copyrighted literature
+/research/.venv/
+/research/logs/
+/research/run_rest.sh
+/research/data/raw/lit/
+__pycache__/
+*.pyc
+
+# raw downloads: only the extracted files that the code reads are published
+/research/data/raw/**/*.zip
+/research/data/raw/french/Portfolios_Formed_on_E-P.csv

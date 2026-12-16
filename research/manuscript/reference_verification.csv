@@ -1,0 +1,68 @@
+key,doi,status,crossref_title,notes
+Ang2006,10.1111/j.1540-6261.2006.00836.x,OK,The Cross‐Section of Volatility and Expected Returns, | CR: The Journal of Finance 2006 61(1) 259-299
+AngTimmermann2012,10.1146/annurev-financial-110311-101808,OK,Regime Changes and Financial Markets, | CR: Annual Review of Financial Economics 2012 4(1) 313-337
+Arnott2019,10.3905/jfds.2019.1.064,OK,A Backtesting Protocol in the Era of Machine Learning, | CR: The Journal of Financial Data Science 2019 1(1) 64-74
+Asness2013,10.1111/jofi.12021,OK,Value and Momentum Everywhere, | CR: The Journal of Finance 2013 68(3) 929-985
+Avramov2023,10.1287/mnsc.2022.4449,OK,Machine Learning vs. Economic Restrictions: Evidence from Stock Return Predictability, | CR: Management Science 2023 69(5) 2587-2619
+Bailey2014,10.1090/noti1105,OK,Pseudo-Mathematics and Financial Charlatanism: The Effects of Backtest Overfitting on Out-of-Sample Performance, | CR: Notices of the American Mathematical Society 2014 61(5) 458
+Banz1981,10.1016/0304-405X(81)90018-0,OK,The relationship between return and market value of common stocks, | CR: Journal of Financial Economics 1981 9(1) 3-18
+BenderWang2016,10.3905/jpm.2016.42.5.039,OK,Can the Whole Be More Than the Sum of the Parts? <i>Bottom-Up versus Top-Down Multifactor Portfolio Construction</i>, | CR: The Journal of Portfolio Management 2016 42(5) 39-50
+Breiman2001,10.1023/A:1010933404324,OK,Random Forests, | CR: Machine Learning 2001 45(1) 5-32
+Carhart1997,10.1111/j.1540-6261.1997.tb03808.x,OK,On Persistence in Mutual Fund Performance, | CR: The Journal of Finance 1997 52(1) 57-82
+CawleyTalbot2010,,NO-DOI (manual check),,
+ChenPelgerZhu2024,10.1287/mnsc.2023.4695,OK,Deep Learning in Asset Pricing, | CR: Management Science 2024 70(2) 714-750
+Chipman2010,10.1214/09-AOAS285,OK,BART: Bayesian additive regression trees, | CR: The Annals of Applied Statistics 2010 4(1) 266-298
+ChopraZiemba1993,10.3905/jpm.1993.409440,OK,"The Effect of Errors in Means, Variances, and Covariances on Optimal Portfolio Choice", | CR: The Journal of Portfolio Management 1993 19(2) 6-11
+Cornell2002,10.1002/9781118204221,OK,Experiments with Mixtures, | CR: Wiley Series in Probability and Statistics 2002 () 
+deOliveira2011,10.1016/j.eneco.2010.09.008,OK,Portfolio optimization using Mixture Design of Experiments: Scheduling trades within electricity markets, | CR: Energy Economics 2011 33(1) 24-32
+DeMiguel2009,10.1093/rfs/hhm075,OK,"Optimal Versus Naive Diversification: How Inefficient is the 1/
+                    <i>N</i>
+                    Portfolio Strategy?", | CR: Review of Financial Studies 2009 22(5) 1915-1953
+Demsar2006,,NO-DOI (manual check),,
+EhsaniLinnainmaa2022,10.1111/jofi.13131,OK,Factor Momentum and the Momentum Factor, | CR: The Journal of Finance 2022 77(3) 1877-1919
+FamaFrench1993,10.1016/0304-405X(93)90023-5,OK,Common risk factors in the returns on stocks and bonds, | CR: Journal of Financial Economics 1993 33(1) 3-56
+FamaFrench2015,10.1016/j.jfineco.2014.10.010,OK,A five-factor asset pricing model, | CR: Journal of Financial Economics 2015 116(1) 1-22
+Fitzgibbons2017,10.3905/joi.2017.26.4.153,CHECK,"Long-Only Style Investing: <i>Don’t Just Mix, Integrate</i>",title overlap 0.78 | CR: The Journal of Investing 2017 26(4) 153-164
+FrazziniPedersen2014,10.1016/j.jfineco.2013.10.005,OK,Betting against beta, | CR: Journal of Financial Economics 2014 111(1) 1-25
+French2026,,NO-DOI (manual check),,
+Freyberger2020,10.1093/rfs/hhz123,OK,Dissecting Characteristics Nonparametrically, | CR: The Review of Financial Studies 2020 33(5) 2326-2377
+GelmanRubin1992,10.1214/ss/1177011136,OK,Inference from Iterative Simulation Using Multiple Sequences, | CR: Statistical Science 1992 7(4) 457-472
+GneitingRaftery2007,10.1198/016214506000001437,OK,"Strictly Proper Scoring Rules, Prediction, and Estimation", | CR: Journal of the American Statistical Association 2007 102(477) 359-378
+Gu2020,10.1093/rfs/hhaa009,OK,Empirical Asset Pricing via Machine Learning, | CR: The Review of Financial Studies 2020 33(5) 2223-2273
+GuptaKelly2019,10.3905/jpm.2019.45.3.013,OK,Factor Momentum Everywhere, | CR: The Journal of Portfolio Management 2019 45(3) 13-36
+Harvey2016,10.1093/rfs/hhv059,OK,… and the Cross-Section of Expected Returns, | CR: Review of Financial Studies 2016 29(1) 5-68
+Hill2020,10.1146/annurev-statistics-031219-041110,OK,Bayesian Additive Regression Trees: A Review and Look Forward, | CR: Annual Review of Statistics and Its Application 2020 7(1) 251-278
+HolthausenLarcker1992,10.1016/0165-4101(92)90025-W,OK,The prediction of stock returns using financial statement information, | CR: Journal of Accounting and Economics 1992 15(2-3) 373-411
+Hou2020,10.1093/rfs/hhy131,OK,Replicating Anomalies, | CR: The Review of Financial Studies 2020 33(5) 2019-2133
+JagannathanMa2003,10.1111/1540-6261.00580,OK,Risk Reduction in Large Portfolios: Why Imposing the Wrong Constraints Helps, | CR: The Journal of Finance 2003 58(4) 1651-1683
+JegadeeshTitman1993,10.1111/j.1540-6261.1993.tb04702.x,OK,Returns to Buying Winners and Selling Losers: Implications for Stock Market Efficiency, | CR: The Journal of Finance 1993 48(1) 65-91
+KaczmarekPerez2022,10.1080/1331677X.2021.1875865,OK,Building portfolios based on machine learning predictions, | CR: Economic Research-Ekonomska Istraživanja 2022 35(1) 19-37
+KapelnerBleich2016,10.18637/jss.v070.i04,OK,<b>bartMachine</b>: Machine Learning with Bayesian Additive Regression Trees, | CR: Journal of Statistical Software 2016 70(4) 
+Kelly2024,10.1111/jofi.13298,OK,The Virtue of Complexity in Return Prediction, | CR: The Journal of Finance 2024 79(1) 459-503
+Kozak2020,10.1016/j.jfineco.2019.06.008,OK,Shrinking the cross-section, | CR: Journal of Financial Economics 2020 135(2) 271-292
+LedoitWolf2008,10.1016/j.jempfin.2008.03.002,OK,Robust performance hypothesis testing with the Sharpe ratio, | CR: Journal of Empirical Finance 2008 15(5) 850-859
+Leippold2022,10.1016/j.jfineco.2021.08.017,OK,Machine learning in the Chinese stock market, | CR: Journal of Financial Economics 2022 145(2) 64-82
+LiuYeh2017,10.1007/s00521-015-2090-x,OK,Using mixture design and neural networks to build stock selection decision support systems, | CR: Neural Computing and Applications 2017 28(3) 521-535
+Lo2004,10.3905/jpm.2004.442611,OK,The Adaptive Markets Hypothesis, | CR: The Journal of Portfolio Management 2004 30(5) 15-29
+McLeanPontiff2016,10.1111/jofi.12365,OK,Does Academic Research Destroy Stock Return Predictability?, | CR: The Journal of Finance 2016 71(1) 5-32
+Merton1980,10.1016/0304-405X(80)90007-0,OK,On estimating the expected return on the market, | CR: Journal of Financial Economics 1980 8(4) 323-361
+NadeauBengio2003,10.1023/A:1024068626366,OK,Inference for the Generalization Error, | CR: Machine Learning 2003 52(3) 239-281
+NovyMarx2013,10.1016/j.jfineco.2013.01.003,OK,The other side of value: The gross profitability premium, | CR: Journal of Financial Economics 2013 108(1) 1-28
+NovyMarxVelikov2016,10.1093/rfs/hhv063,OK,A Taxonomy of Anomalies and Their Trading Costs, | CR: Review of Financial Studies 2016 29(1) 104-147
+PinelisRuppert2022,10.1016/j.jfds.2021.12.001,OK,Machine learning portfolio allocation, | CR: The Journal of Finance and Data Science 2022 8() 35-54
+PolitisRomano1994,10.1080/01621459.1994.10476870,OK,The Stationary Bootstrap, | CR: Journal of the American Statistical Association 1994 89(428) 1303-1313
+QuioneroCandela2008,10.7551/mitpress/9780262170055.001.0001,OK,Dataset Shift in Machine Learning, | CR:  2008 () 
+RasekhschaffeJones2019,10.1080/0015198X.2019.1596678,OK,Machine Learning for Stock Selection, | CR: Financial Analysts Journal 2019 75(3) 70-88
+RasmussenWilliams2006,10.7551/mitpress/3206.001.0001,CHECK,Gaussian Processes for Machine Learning,year 2005 | CR:  2005 () 
+Scheffe1958,10.1111/j.2517-6161.1958.tb00299.x,OK,Experiments with Mixtures, | CR: Journal of the Royal Statistical Society Series B: Statistical Methodology 1958 20(2) 344-360
+Scheffe1963,10.1111/j.2517-6161.1963.tb00506.x,OK,The Simplex-Centroid Design for Experiments with Mixtures, | CR: Journal of the Royal Statistical Society Series B: Statistical Methodology 1963 25(2) 235-251
+SmolaScholkopf2004,10.1023/B:STCO.0000035301.49549.88,OK,A tutorial on support vector regression, | CR: Statistics and Computing 2004 14(3) 199-222
+Wu2020,10.1109/MIS.2020.2973626,OK,Stock Selection Model Based on Machine Learning with Wisdom of Experts and Crowds, | CR: IEEE Intelligent Systems 2020 35(2) 54-64
+YehDataset2015,10.24432/C5SC7G,OK (DataCite/doi.org),Stock Portfolio Performance,year=2015
+YehLiu2020,10.1186/s40854-020-00209-x,OK,Discovering optimal weights in weighted-scoring stock-picking models: a mixture design approach, | CR: Financial Innovation 2020 6(1) 
+Asness2017,10.3905/jpm.2017.43.5.072,OK,Contrarian Factor Timing is Deceptively Difficult, | CR: The Journal of Portfolio Management 2017 43(5) 72-87
+Cotturo2026,10.1093/jjfinec/nbag006,OK,Multifactor Timing with Deep Learning, | CR: Journal of Financial Econometrics 2026 24(3) 
+HaddadKozakSantosh2020,10.1093/rfs/hhaa017,OK,Factor Timing, | CR: The Review of Financial Studies 2020 33(5) 1980-2018
+Kagkadis2024,10.1093/rapstu/raad010,OK,Factor Timing with Portfolio Characteristics, | CR: The Review of Asset Pricing Studies 2024 14(1) 84-118
+Krogh2026,10.1016/j.jempfin.2026.101767,OK,Factor timing in a nonlinear world, | CR: Journal of Empirical Finance 2026 89() 101767
+Lehnherr2025,10.1080/0015198X.2025.2474385,OK,Optimal Factor Timing in a High-Dimensional Setting, | CR: Financial Analysts Journal 2025 81(2) 51-66
