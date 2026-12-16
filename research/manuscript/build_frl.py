@@ -230,7 +230,9 @@ def cover_letter_docx(n_words):
         "We believe the letter suits the journal's readership: it speaks to factor investing, portfolio choice and the "
         "out-of-sample evaluation of machine-learning methods in finance, and it delivers a clear, practically relevant result "
         "with dependence-aware inference. The main text has "
-        f"{n_words} words; the full evidence is in an Internet Appendix, and all data and code are available for replication.",
+        f"{n_words:,} words, and the full evidence is in an Internet Appendix.",
+        "All data, code, raw predictions and the scripts that rebuild every table and figure are publicly available at "
+        f"{TB.REPO_URL} and are archived at Zenodo under the DOI {TB.ZENODO_DOI} (https://doi.org/{TB.ZENODO_DOI}).",
         "The manuscript is original, has not been published, and is not under consideration elsewhere. All authors approved the "
         "submission, and we declare no competing interests.",
         "Yours sincerely,",
