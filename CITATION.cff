@@ -3,6 +3,7 @@ message: "If you use this software or its results, please cite it as below."
 title: "Replication package for: Do learned factor-weight surfaces survive regime change? Evidence from mixture-designed stock selection"
 version: 1.0.0
 license: MIT
+doi: 10.5281/zenodo.25269368
 date-released: 2026-12-16
 authors:
   - family-names: Jerath

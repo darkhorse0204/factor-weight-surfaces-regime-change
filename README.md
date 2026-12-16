@@ -1,5 +1,7 @@
 # Do learned factor-weight surfaces survive regime change?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25269368.svg)](https://doi.org/10.5281/zenodo.25269368)
+
 Replication package for the paper *Do learned factor-weight surfaces survive regime change? A Bayesian and machine-learning re-evaluation of mixture-designed stock selection*.
 
 **Authors:**
@@ -46,7 +48,7 @@ Both write Word and PDF files (PDF via pdflatex, Elsevier elsarticle class inclu
 
 ## How to cite
 
-If you use this code or its results, please cite the paper and this replication package. Citation metadata is in `CITATION.cff`, so GitHub's "Cite this repository" button gives a formatted reference.
+If you use this code or its results, please cite the paper and this replication package. The archived version 1.0.0 has the DOI [10.5281/zenodo.25269368](https://doi.org/10.5281/zenodo.25269368). Citation metadata is in `CITATION.cff`, so GitHub's "Cite this repository" button gives a formatted reference.
 
 ## Licence
 

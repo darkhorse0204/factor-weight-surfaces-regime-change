@@ -69,5 +69,6 @@ REFS = [
     ("Kagkadis2024", "Kagkadis, A., Nolte, I., Nolte, S., & Vasilas, N. (2024). Factor timing with portfolio characteristics. The Review of Asset Pricing Studies, 14(1), 84-118.", "10.1093/rapstu/raad010"),
     ("Krogh2026", "Krogh, M. S. (2026). Factor timing in a nonlinear world. Journal of Empirical Finance, 89, 101767.", "10.1016/j.jempfin.2026.101767"),
     ("Herren2025", "Herren, A., Hahn, P. R., Murray, J. S., & Carvalho, C. M. (2025). StochTree: BART-based modeling in R and Python. arXiv:2512.12051.", "10.48550/arXiv.2512.12051"),
+    ("JerathMishra2026", "Jerath, A., & Mishra, P. (2026). Replication package for: Do learned factor-weight surfaces survive regime change? Evidence from mixture-designed stock selection (Version 1.0.0) [Software]. Zenodo.", "10.5281/zenodo.25269368"),
     ("Lehnherr2025", "Lehnherr, R., Mehta, M., & Nagel, S. (2025). Optimal factor timing in a high-dimensional setting. Financial Analysts Journal, 81(2), 51-66.", "10.1080/0015198X.2025.2474385"),
 ]
