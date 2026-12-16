@@ -44,6 +44,10 @@ python research/manuscript/build_manuscript.py   # extended version
 
 Both write Word and PDF files (PDF via pdflatex, Elsevier elsarticle class included) to `deliverables/`.
 
+## How to cite
+
+If you use this code or its results, please cite the paper and this replication package. Citation metadata is in `CITATION.cff`, so GitHub's "Cite this repository" button gives a formatted reference.
+
 ## Licence
 
 The code is released under the MIT licence (see `LICENSE`). The input data keep their own terms: the UCI data set is licensed under CC BY 4.0, and the Kenneth R. French Data Library files are subject to the library's terms of use.
