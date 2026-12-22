@@ -51,9 +51,10 @@ def _wq(data, model):
 # ------------------------------------------------------------------ abstract
 def abstract():
     fr = TR.sf("fr_rank_persistence")
-    return ("Weighted-scoring stock selection combines stock-picking concepts with weights usually set by judgement, and mixture "
-            "designs with machine-learning surrogates have been proposed to learn which weights perform best. We test whether such "
-            "learned weight–performance surfaces carry over to the next market regime. Using the public UCI mixture-design data "
+    return ("In weighted-scoring stock selection, stocks are ranked by a weighted sum of their scores on several stock-picking "
+            "criteria, and mixture-design studies estimate the criterion weights by fitting machine-learning surrogates to the "
+            "back-tested performance of systematically designed weight vectors. In this paper, we test whether such learned "
+            "weight–performance surfaces remain valid in the next market regime. Using the public UCI mixture-design data "
             "(four US regimes, 1990–2010) and a reproducible laboratory of 63 weightings of six concept portfolios over twelve "
             "five-year US regimes (1963–2023), we compare eight surrogates, including Bayesian additive regression trees and "
             "Gaussian processes, with a no-model persistence baseline. The surrogates interpolate well within a regime (mean "
@@ -90,23 +91,27 @@ def body_items():
     reg_ew = [reg.loc["EW", o] for o in ret_objs]
     return [
         ("h1", "1. Introduction"),
-        ("p", "Multi-factor stock selection by weighted scoring is a workhorse of quantitative equity management: stocks are scored on "
-              "several stock-picking concepts, such as value, profitability, momentum, size and low risk (Banz, 1981; Fama & French, 1993; "
-              "Jegadeesh & Titman, 1993; Novy-Marx, 2013; Frazzini & Pedersen, 2014; Asness et al., 2013), the scores are combined with a "
-              "vector of weights, and the top-ranked stocks are bought. The weights are usually set equal or by judgement. Liu and Yeh "
-              "(2017) proposed to learn them. Because the weights are non-negative and sum to one, they are the components of a mixture, so "
-              "a simplex-centroid design (Scheffé, 1963) allocates 63 weight vectors; each is back-tested, a neural network learns the "
-              "mapping from weights to return and risk indicators, and the fitted surface is optimised. Yeh and Liu (2020) apply the "
-              "same idea with Scheffé polynomials to Taiwanese stocks."),
+        ("p", "Quantitative equity managers often rank stocks by a weighted score built from several characteristics, for instance "
+              "book-to-market value (Fama & French, 1993), firm size (Banz, 1981), price momentum (Jegadeesh & Titman, 1993), gross "
+              "profitability (Novy-Marx, 2013) and low beta (Frazzini & Pedersen, 2014); the highest-scoring stocks form the portfolio. "
+              "The weight given to each characteristic is typically fixed by convention, often 1/N, or by managerial judgement. Liu and "
+              "Yeh (2017) proposed estimating these weights instead. Admissible weight vectors lie on the probability simplex, so they "
+              "can be treated as the proportions of a mixture experiment, and a simplex-centroid design (Scheffé, 1963) supplies 63 "
+              "vectors spread over the simplex. Every vector is back-tested, a neural network is trained to map weights to return and "
+              "risk indicators, and the trained surface is optimised. Yeh and Liu (2020) carried the approach over to Taiwanese "
+              "equities with Scheffé polynomials."),
         ("p", "Such a surface is learned in one market regime but used to choose weights for the next. Liu and Yeh (2017) observed that "
               "its cross-period predictive accuracy was unstable, and higher for risk than for return, but without a baseline or formal "
-              "inference. Finance theory predicts this asymmetry: expected returns are far harder to estimate than second moments "
-              "(Merton, 1980; Chopra & Ziemba, 1993), anomaly returns decay and switch with regimes (McLean & Pontiff, 2016; Ang & "
-              "Timmermann, 2012), and optimised portfolios rarely beat equal weights out of sample (DeMiguel et al., 2009)."),
-        ("p", "We test whether learned factor-weight surfaces are decision-relevant once interpolation within a regime is separated "
-              "from transfer to the next regime. We evaluate eight surrogates, including Bayesian additive regression trees (BART; "
-              "Chipman et al., 2010) and Gaussian processes, on the public UCI data and on a new, fully reproducible laboratory built "
-              "from the Kenneth R. French Data Library with twelve five-year regimes. Every surrogate is compared with persistence, "
+              "inference. Asset-pricing research gives reasons to expect such an asymmetry. Mean returns are estimated far less precisely "
+              "than variances and covariances (Merton, 1980), and errors in the means dominate the losses of optimised portfolios "
+              "(Chopra & Ziemba, 1993); the premia of anomaly strategies shrink after publication and shift between market states "
+              "(McLean & Pontiff, 2016; Ang & Timmermann, 2012); and estimated weights struggle to improve on the naive 1/N rule "
+              "(DeMiguel et al., 2009)."),
+        ("p", "This letter asks whether learned factor-weight surfaces stay useful for decisions once interpolation inside a regime "
+              "is distinguished from transfer to a later one. Eight surrogates are compared, among them Gaussian-process regression and "
+              "the Bayesian tree ensemble BART of Chipman et al. (2010). They are applied to the public UCI data and to a new laboratory, "
+              "fully reproducible, that we assemble from published US characteristic portfolios and divide into twelve five-year "
+              "regimes. Every surrogate is compared with persistence, "
               "which predicts next-regime performance by current-regime performance without any model, and every decision is compared "
               "with equal weights (1/N). Inference accounts for the overlap between consecutive regime transitions."),
         ("p", "Three findings emerge. First, interpolation within a regime is easy, but in-sample fit is uninformative: flexible models "
@@ -123,13 +128,14 @@ def body_items():
               "model."),
 
         ("h1", "2. Data and design"),
-        ("p", "*UCI data.* The Stock Portfolio Performance data (Yeh, 2015; Liu & Yeh, 2017) contain 63 simplex-centroid weightings of "
-              "six concepts (large book-to-price, return on equity, sales-to-price and prior-quarter return, large market value, small "
-              "beta). Each weighting selects the top 10% of US stocks by weighted score, with quarterly rebalancing, in four five-year "
-              "periods from 1990Q4 to 2010Q3. Six indicators are recorded: annual return, alpha, beta, total risk, and absolute and "
-              "relative win rates."),
-        ("p", "*French laboratory.* Each concept is represented by a long-only, value-weighted characteristic portfolio from the "
-              "Kenneth R. French Data Library (French, 2026), and a weighting's monthly return is the weighted mix of the six portfolios. "
+        ("p", "*UCI data.* The UCI data set of Yeh (2015), introduced by Liu and Yeh (2017), records 63 simplex-centroid weightings of "
+              "six criteria: high book-to-price, high return on equity, high sales-to-price, high prior-quarter return, large market "
+              "capitalisation and low beta. For each weighting, the US stocks in the top decile of the weighted score are held and "
+              "rebalanced every quarter over four consecutive five-year periods (1990Q4–2010Q3). For each period the data report six "
+              "outcomes: annualised return, CAPM alpha, CAPM beta, return volatility, and the shares of quarters with a positive return "
+              "and with a return above the market."),
+        ("p", "*French laboratory.* We represent each criterion by a published long-only, value-weighted characteristic portfolio "
+              "(French, 2026); in every month a weighting earns the weight-averaged return of the six portfolios. "
               "July 1963 to June 2023 is split into twelve non-overlapping 60-month regimes, and the same indicators, plus the Sharpe "
               "ratio, are computed for the 63 weightings from 20 quarterly returns per regime. Portfolio mixing differs from the "
               "stock-level score integration of the UCI data, so agreement between the two data sets is informative."),
@@ -141,14 +147,15 @@ def body_items():
               "persistence. E3 evaluates 90% predictive intervals by coverage and interval score. E4 evaluates decisions: the weighting "
               "chosen in regime τ is scored by its percentile and regret in regime τ + 1 against 1/N, and an annual walk-forward test "
               "(July 1968–October 2026, 700 months) refits each rule on the previous 60 months, selects weights on a 3,003-point "
-              "simplex lattice and holds them as a monthly-rebalanced mix, gross and net of costs of 10–50 basis points per side."),
+              "simplex lattice and holds them as a mix rebalanced every month; performance is reported before costs and after "
+              "proportional costs of 10, 25 and 50 bp on each trade."),
         ("fig", ("fig1_study_design.png", CAP_FIG1)),
         ("p", "*Inference.* Consecutive transitions share a regime, so confidence intervals for the eleven French transitions come from a "
               "circular block bootstrap with blocks of three transitions (20,000 resamples). Equivalence with persistence is tested by "
               "two one-sided tests with a margin of ±0.05 in rank correlation. The margin was chosen after the primary comparisons, so "
-              "these tests are exploratory; Table ⟨IA:table_equiv_sens⟩ of the Internet Appendix varies the margin, the block length "
-              "and the set of transitions. Walk-forward Sharpe-ratio differences are tested with a paired circular block bootstrap of "
-              "12-month blocks (Ledoit & Wolf, 2008)."),
+              "these tests are exploratory, and Internet Appendix Table ⟨IA:table_equiv_sens⟩ shows how the conclusions respond to the "
+              "margin, the bootstrap block length and the choice of transitions. For walk-forward Sharpe-ratio differences, both return "
+              "series are resampled jointly in circular blocks of twelve months, following Ledoit and Wolf (2008)."),
 
         ("h1", "3. Results"),
         ("h2", "3.1. Interpolation is easy; in-sample fit is uninformative"),
@@ -193,14 +200,14 @@ def body_items():
               f"({min(reg_ew):.1f}–{max(reg_ew):.1f}). Risk objectives succeed: the weighting chosen for minimum beta lands, on average, "
               f"at the {TR.ordn(Fd.loc['BART', 'SysRisk'] * 100)} percentile of the next regime and that for minimum total risk at the "
               f"{TR.ordn(Fd.loc['BART', 'TotRisk'] * 100)} (Table ⟨IA:table_decisions⟩)."),
-        ("p", "The walk-forward test confirms this (Table ⟨tab_walkforward⟩). BART's maximum-Sharpe rule earns a Sharpe ratio of "
-              f"{f2(_roll('BART-Sharpe', 'sharpe'))} against {f2(_roll('EW', 'sharpe'))} for 1/N (difference "
+        ("p", "The walk-forward test confirms this (Table ⟨tab_walkforward⟩). Over 700 months, BART's maximum-Sharpe rule attains "
+              f"{f2(_roll('BART-Sharpe', 'sharpe'))}, compared with {f2(_roll('EW', 'sharpe'))} for 1/N (difference "
               f"{f3(_roll('BART-Sharpe', 'sharpe_diff_vs_EW'))}, p = {_roll('BART-Sharpe', 'p_vs_EW'):.2f}). Its minimum-risk rule "
               f"lowers volatility by {(1 - _roll('BART-MinRisk', 'vol_ratio_vs_EW')) * 100:.0f}% without a significant change in the "
               f"Sharpe ratio (p = {_roll('BART-MinRisk', 'p_vs_EW'):.2f}), close to a minimum-variance portfolio. Because 1/N trades "
               f"least ({_cost('EW', 'oneway_turnover_pa') * 100:.0f}% one-way turnover per year against "
               f"{_cost('BART-Sharpe', 'oneway_turnover_pa') * 100:.0f}% for BART's maximum-Sharpe rule), costs only widen its lead: at "
-              f"50 basis points per side its Sharpe ratio is {f2(_cost('EW', 'sharpe_50bp'))}, against "
+              f"a cost of 50 bp on each trade, 1/N keeps a Sharpe ratio of {f2(_cost('EW', 'sharpe_50bp'))}, against "
               f"{f2(_cost('BART-Sharpe', 'sharpe_50bp'))} and {f2(_cost('BART-MinRisk', 'sharpe_50bp'))} for the two BART rules."),
         ("table", tab_walkforward),
         ("h2", "3.4. Robustness"),
@@ -286,9 +293,9 @@ def tab_walkforward(m):
              "Sharpe ratio, 50 bp", "Turnover % p.a."], rows,
             "Walk-forward test, French laboratory, July 1968 to October 2026 (700 months).",
             notes="Each July the rule is refitted on the previous 60 months and its weights are held as a monthly-rebalanced mix of the "
-                  "six concept portfolios. ΔSharpe: difference in annualised Sharpe ratio from 1/N, with the p-value of a paired "
-                  "circular block bootstrap (12-month blocks). 50 bp: net of proportional costs of 50 basis points per side on the "
-                  "two-way traded value. Turnover: one-way, including the monthly reset of drifted weights.", font_size=7.5)
+                  "six concept portfolios. ΔSharpe: difference in annualised Sharpe ratio from 1/N, with the p-value from resampling both return "
+                  "series jointly in circular 12-month blocks. 50 bp: after charging 0.5% of the value of every purchase and every sale. "
+                  "Turnover: one-way, including the monthly reset of drifted weights.", font_size=7.5)
 
 
 CAP_FIG1 = ("Study design. Weight vectors of six stock-picking concepts are allocated by a simplex-centroid mixture design, "

@@ -40,9 +40,10 @@ FUTURE = [
     "testing whether conditional surfaces transfer better than unconditional ones.",
 ]
 
-DATA_AVAIL = ("The UCI Stock Portfolio Performance data set is publicly available under a CC BY 4.0 licence (https://doi.org/10.24432/C5SC7G). "
-              "Kenneth R. French Data Library files are publicly available at https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html; "
-              "the exact files used (CRSP vintage 2026-10) are identified by SHA-256 checksums in the replication package.")
+DATA_AVAIL = ("The UCI data (Yeh, 2015) can be downloaded from https://doi.org/10.24432/C5SC7G under CC BY 4.0. The "
+              "characteristic-portfolio returns are distributed free of charge at "
+              "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html; the replication package lists the "
+              "SHA-256 checksums of the exact files used (CRSP vintage 2026-10).")
 REPO_URL = "https://github.com/darkhorse0204/factor-weight-surfaces-regime-change"
 ZENODO_DOI = "10.5281/zenodo.25269368"   # version DOI of release v1.0.0 (concept DOI, all versions: 10.5281/zenodo.25269367)
 CODE_AVAIL = ("All code, input data with checksums, raw predictions, result tables, figures and the scripts that generate this "
@@ -50,12 +51,12 @@ CODE_AVAIL = ("All code, input data with checksums, raw predictions, result tabl
                                                               f"https://doi.org/{ZENODO_DOI}." if ZENODO_DOI else "."))
 CODE_AVAIL_BLIND = ("All code, raw predictions, result tables, figures and the script that generates this manuscript are available "
                     "in an anonymised replication repository: [anonymised link to be inserted at submission].")
-FUNDING = ("This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.")
-COMPETING = ("The authors declare that they have no known competing financial interests or personal relationships that "
-             "could have appeared to influence the work reported in this paper.")
-CREDIT = ("**Ansh Jerath:** Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, "
-          "Writing – original draft. **Pallavi Mishra:** Conceptualization, Methodology, Validation, Supervision, Project administration, "
-          "Writing – review & editing.")
+FUNDING = "No external funding was received for this work."
+COMPETING = ("Neither author has any financial or personal relationship that could have influenced the work reported "
+             "here.")
+CREDIT = ("Conceptualization: A.J., P.M. Methodology: A.J., P.M. Software: A.J. Validation: P.M. Formal analysis: A.J. "
+          "Investigation: A.J. Data curation: A.J. Visualization: A.J. Writing – original draft: A.J. Writing – review & "
+          "editing: P.M. Supervision: P.M. Project administration: P.M. (A.J.: Ansh Jerath; P.M.: Pallavi Mishra.)")
 
 APPENDIX_A_INTRO = (
     "The sampler follows Chipman et al. (2010) with the proposal mechanism and Metropolis–Hastings ratios of Kapelner and Bleich (2016). "

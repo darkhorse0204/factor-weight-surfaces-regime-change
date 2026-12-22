@@ -30,10 +30,9 @@ WORD_LIMIT = 2500
 # Elsevier's wording for the declaration of generative AI use in the writing process. Set to True if AI tools were used to
 # prepare the manuscript: Elsevier's policy requires the statement in that case.
 INCLUDE_AI_DECLARATION = True
-AI_DECLARATION = ("During the preparation of this work the authors used Claude (Anthropic) in order to draft and edit the text, "
-                  "write and check the analysis code, and typeset the manuscript. After using this "
-                  "tool/service, the authors reviewed and edited the content as needed and take full responsibility for the content "
-                  "of the published article.")
+AI_DECLARATION = ("Generative AI was used in preparing this work: the authors used Claude (Anthropic) to draft and edit the text, "
+                  "to write and check the analysis code and to typeset the manuscript. The authors then reviewed and revised all "
+                  "of the content and take full responsibility for the published article.")
 
 # ------------------------------------------------------------------ Internet Appendix: sections of the long paper, relabelled
 IA_SECTIONS = {"4": "B", "5": "C", "6": "D", "7": "E", "8": "F"}
