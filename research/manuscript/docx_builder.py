@@ -386,7 +386,7 @@ class Manuscript:
     def references(self, entries):
         """entries: list of formatted references (with *italic* markup) in citation order."""
         for k, txt in enumerate(entries, start=1):
-            p = self._p(WD_ALIGN_PARAGRAPH.JUSTIFY, after=4)
+            p = self._p(WD_ALIGN_PARAGRAPH.LEFT, after=4)
             if self.authoryear:      # Harvard list: alphabetical, hanging indent, no numbers
                 p.paragraph_format.left_indent = Cm(0.6)
                 p.paragraph_format.first_line_indent = Cm(-0.6)

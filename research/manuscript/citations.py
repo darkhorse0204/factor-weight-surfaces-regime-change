@@ -309,6 +309,36 @@ def format_reference_harv(text, doi, latex=True, esc=lambda s: s):
     return label, (surn[0].lower(), r["year"], r["title"].lower()), body
 
 
+def format_reference_nature(text, doi):
+    """Nature Portfolio style (Scientific Reports): 'Liu, Y.-C. & Yeh, I.-C. Title. *Journal* **28**, 521–535 (2017).'
+    More than five authors: first author et al. Returns text with *italic* and **bold** markup for the Word builder."""
+    r = parse_reference(text, doi)
+    au = [f"{s}, {i}" if i else s for i, s in r["authors"]]
+    if len(au) > 5:
+        names = au[0] + " et al."
+    elif len(au) > 1:
+        names = ", ".join(au[:-1]) + " & " + au[-1]
+    else:
+        names = au[0]
+    if r.get("eds"):
+        names += " (eds)"
+    stop = lambda s: s if s[-1:] in "?!." else s + "."
+    if r["kind"] == "article":
+        pages = r["pages"].replace("-", "–")
+        body = f"{names} {stop(r['title'])} *{r['journal']}* **{r['vol']}**, {pages} ({r['year']})."
+    elif r["kind"] == "book":
+        body = f"{names} *{r['title']}* ({r['publisher']}, {r['year']})."
+    else:
+        body = f"{names} {r['title']} ({r['year']})."
+    if r.get("note"):
+        body += " " + r["note"][0].upper() + r["note"][1:] + "."
+    if r["doi"]:
+        body += f" https://doi.org/{r['doi']}"
+    elif r["url"]:
+        body += f" {r['url']}"
+    return body
+
+
 def split_cell(v):
     """Numeric cells such as '0.19 (p = 0.123)' or '-0.15 [-0.22, -0.07]' are set on two lines."""
     v = str(v)
