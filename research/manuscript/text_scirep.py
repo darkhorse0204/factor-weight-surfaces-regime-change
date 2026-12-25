@@ -266,6 +266,59 @@ def end_statements(blind=False):
                                             "draft. P.M. validated the results, supervised and administered the project, and reviewed "
                                             "and edited the manuscript. Both authors reviewed and approved the final manuscript."))
     out.append(("Competing interests", "The authors declare no competing interests."))
-    out.append(("Additional information", "Supplementary Information accompanies this paper. "
-                + ("" if blind else "Correspondence and requests for materials should be addressed to P.M.")))
+    if not blind:
+        out.append(("Additional information", "Correspondence and requests for materials should be addressed to P.M."))
     return out
+
+
+# ====================================================================== self-contained version (no Supplementary Information)
+# The long-paper content is reused; its numbered headings and section cross-references are mapped to the article's
+# Introduction / Results / Discussion / Methods structure.
+SECTION_MAP = [
+    (r"We state the corresponding hypotheses in Section 3\.", "The corresponding hypotheses are stated below."),
+    (r"\bSection 6\.6\b", "the robustness checks"),
+    (r"\bSections? [45](?:\.\d+)?\b", "the Methods"),
+    (r"\bSection 6(?:\.\d+)?\b", "the Results"),
+    (r"\bSection [2789](?:\.\d+)?\b", "the Discussion"),
+    (r"\bAppendix A\b", "the Methods"),
+]
+
+
+def strip_number(heading):
+    """'6.2 Within-regime interpolation (RQ1)' -> 'Within-regime interpolation (RQ1)'."""
+    import re
+    return re.sub(r"^\d+(?:\.\d+)*\.?\s+", "", heading)
+
+
+def full_main_items():
+    """Introduction, Results and Discussion of the self-contained article (counted towards the 4,500-word limit)."""
+    import text_front as TF
+    short = {k: v for k, v in enumerate(main_items())}
+    intro = [v for k, v in short.items() if v[0] == "p"][:2]          # the reworded opening paragraphs
+    findings = [v for v in main_items() if v[0] == "p" and v[1].startswith("Three findings emerge")]
+    design = [v for v in main_items() if v[0] in ("p", "fig") and (v[0] == "fig" and v[1][0] == "fig1_study_design.png"
+                                                                     or v[0] == "p" and v[1].startswith("Fig. ⟨fig1"))]
+    limits = [v for v in main_items() if v[0] == "p" and v[1].startswith("The evidence has limits")]
+    items = [("h1", "Introduction")] + intro + [
+        ("p", TF.INTRO[3]),
+        ("p", TF.INTRO[4]),
+        ("p", "The hypotheses below were derived from the literature reviewed above; H1–H3 concern prediction and H4 concerns "
+              "decisions."),
+        ("bullets", TF.HYPOTHESES),
+    ] + findings + [
+        ("p", "Table ⟨table_lit⟩ positions the study against its closest predecessors."),
+        ("table", TR.table_lit),
+        ("h1", "Results"),
+        ("h2", "Study design"),
+    ] + design + TR.results_items() + [("h1", "Discussion")] + TR.discussion_items() + [("h2", "Limitations")] + limits
+    return items
+
+
+def full_methods_items():
+    """Methods of the self-contained article (no word limit): data, methodology, BART implementation and diagnostics."""
+    import text_back as TB
+    import text_methods as TM
+    llm = [v for v in methods_items() if v[0] == "p" and v[1].startswith("Claude (Anthropic)")]
+    return ([("h1", "Methods")] + TM.DATA + [("table", TR.table_data)] + TR.data_fig_items() + TM.METHODS
+            + [("h2", "BART implementation and diagnostics"), ("p", TB.APPENDIX_A_INTRO)] + TR.appendix_items()
+            + [("h2", "Use of large language models")] + llm)
